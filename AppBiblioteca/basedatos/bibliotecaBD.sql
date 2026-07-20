@@ -30,11 +30,18 @@ create table Reservacion
    CONSTRAINT FK_LIBRO FOREIGN KEY (IdLibro) REFERENCES LIBRO(ID),
    CONSTRAINt FK_CEDULAUSUARIO FOREIGN KEY (cedulaUsuario) REFERENCES USUARIO(cedula)
 )
+go
 
+-- datos de prueba
 
-INSERT INTO Libro VALUES(@nombre),('Don Quijote de la Mancha'),('Harry Potter')
+-- el id de Libro es identity, por eso se indica la columna nombre
+INSERT INTO Libro (nombre) VALUES ('Cien anios de soledad'),('Don Quijote de la Mancha'),('Harry Potter')
+
+-- usuarios de prueba para poder demostrar las reservaciones
+INSERT INTO Usuario (cedula, nombre, edad) VALUES ('118220345','Ana Rojas',25),('204550789','Luis Vargas',31)
 
 SELECT * FROM LIBRO
+SELECT * FROM USUARIO
 
 --  SELECT     INSERT     DELETE      UPDATE
 /*
