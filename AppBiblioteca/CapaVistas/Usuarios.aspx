@@ -1,4 +1,4 @@
-﻿<%@ Page Language="C#" AutoEventWireup="true" CodeBehind="Usuarios.aspx.cs" Inherits="AppBiblioteca.CapaVistas.Usuarios" %>
+<%@ Page Language="C#" AutoEventWireup="true" CodeBehind="Usuarios.aspx.cs" Inherits="AppBiblioteca.CapaVistas.Usuarios" %>
 
 <!DOCTYPE html>
 
@@ -41,10 +41,10 @@
             <br />
         </div>
         <div>
-            <asp:Button ID="btnGuardar" runat="server" Text="Guardar"  />
-            <asp:Button ID="btnActualizar" runat="server" Text="Actualizar" />
-            <asp:Button ID="btnEliminar" runat="server" Text="Eliminar" />
-            <asp:Button ID="btnConsultar" runat="server" Text="Consultar"  />
+            <asp:Button ID="btnGuardar" runat="server" Text="Guardar" OnClick="btnGuardar_Click" />
+            <asp:Button ID="btnActualizar" runat="server" Text="Actualizar" OnClick="btnActualizar_Click" />
+            <asp:Button ID="btnEliminar" runat="server" Text="Eliminar" OnClick="btnEliminar_Click" />
+            <asp:Button ID="btnConsultar" runat="server" Text="Consultar" OnClick="btnConsultar_Click" />
         </div>
     </form>
 </body>
